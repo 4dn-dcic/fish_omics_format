@@ -15,7 +15,7 @@ This table is optional and is designed to be used in the case of multiplexed FIS
 
 In such a case, the final Spot localization data is recorded in the :ref:`core`, while the underlying primary localization data can be recorded by using this table, as shown for DNA Spots in the example below.
 
-This table is indexed by ``Loc_ID``, and has a mandatory ``Spot_ID`` column that is used to link individual Localization events to the resulting Spot. In addition, it mandatorily reports the ``X``, ``Y``, ``Z`` coordinates of the SM Localization event and the emission channel (``Channel``) and fluorophore (``Fluor``) that were used to detect the SM Localization event.
+This table is indexed by ``Loc_ID``, and has a mandatory ``Spot_ID`` column that is used to link individual Localization events to the resulting Spot. In addition, it mandatorily reports the ``X``, ``Y``, ``Z`` coordinates of the Localization event and the emission channel (``Channel``) and fluorophore (``Fluor``) that were used to detect the Localization event.
 
 Other columns are at user's discretion.
 
