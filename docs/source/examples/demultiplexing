@@ -13,7 +13,7 @@
 #Software_Repository: https://github.com/repo_name_goes_here
 #Software_PreferredCitationID: https://doi.org/doi_goes_here
 #Intensity_Measurement_Method: Localization centroid intensity
-#^Centroid_Intensity: the signal intensity of the pixel occupying the center-of-mass (i.e. centroid) of this Localization eventd
+#^Centroid_Intensity: the signal intensity of the pixel occupying the center-of-mass (i.e. centroid) of this Localization event
 #^Goodness_of_Fit: measure of how well the fitted point-spread-function (PSF) model matches the observed fluorescence signal of this Localization event, on a relative scale of 0-1
 #^Hyb_ID: the labeling round in which this Localization event was detected
 #Additional_Tables: 4dn_FOF-CT_core, 4dn_FOF-CT_quality, 4dn_FOF-CT_bio, 4dn_FOF-CT_rna, 4dn_FOF-CT_rna_quality
