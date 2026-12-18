@@ -6,10 +6,14 @@ FISH Omics Format - Chromatin Tracing (FOF-CT)
 Changelog
 ---------
 
-2.0.1
+2.1.0
 -----
 
-* Add entry: terminology change 'SM Localization' -> 'Localization event'
+* Replaced the term "Single Molecule (SM) Localization" with "Localization event" throughout the documentation, column and header definitions, worked examples and templates.
+* Renamed the ``#Software_Type`` allowed value "Single Molecule Localization" to "Sub-pixel Localization".
+* Harmonized the ``Photon_Count`` definition ("Number of photons detected for a Localization event or Spot") across the Spot Quality, RNA Spot Quality and Localization Quality tables and templates.
+* Worked examples now use only allowed ``#Software_Type`` values.
+* Format version (``##FOF-CT_Version=``) updated from v2.0 to v2.1 in the header definitions, worked examples and templates; the ``demultiplexing`` and ``undecoded`` templates, which still declared v1.0, now declare v2.1.
 
 2.0.0
 -----

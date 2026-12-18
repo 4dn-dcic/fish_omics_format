@@ -1,4 +1,4 @@
-##FOF-CT_Version=v2.0
+##FOF-CT_Version=v2.1
 ##Table_Namespace=4dn_FOF-CT_quality
 ##XYZ_Unit=micron
 ##Intensity_Unit=photons
@@ -7,7 +7,7 @@
 #Experimenter_Contact: john.doe@email.com
 #Description:  This table report the quality metrics associated with detected bright DNA Spots...
 #Software_Title: SpotQualityCheck
-#Software_Type: QualityControl
+#Software_Type: Precision Assessment
 #Software_Authors: John Doe et al.
 #Software_Description: A pretty clear description.
 #Software_Parameters: Minimum object size = 10 pixel, X-Y-Z Loc_Precision Parameter = 1.01
