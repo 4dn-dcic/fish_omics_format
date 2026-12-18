@@ -1,4 +1,4 @@
-##FOF-CT_Version=v2.0
+##FOF-CT_Version=v2.1
 ##Table_Namespace=4dn_FOF-CT_core
 ##Genome_Assembly=GRCh38 [default value; change if species is not H. sapiens. For M. musculus use CRCm38. For other species follow these `instructions. <https://data.4dnucleome.org/search/?type=Organism>`_ If the genome under study contains INSERTIONS or DELETIONS, describe the custom-assembly by using the ``custom-assembly`` prefix, use a descriptive name and use the core_IN-DEL template]
 ##Modification=

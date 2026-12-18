@@ -2,7 +2,7 @@
   
 Instructions for when the genome under study is modified
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Instructions for reporting the location of Single Molecule (SM) Localization events, DNA Spots and Traces in case the genome under study contains insertions or deletions:
+Instructions for reporting the location of Localization events, DNA Spots and Traces in case the genome under study contains insertions or deletions:
 
 #. Add the ``custom-build`` prefix to the genome build name and introduce a descriptive name detailing the nature of the genome modification.
 #. Insert the following additional fields in the File header
@@ -12,4 +12,4 @@ Instructions for reporting the location of Single Molecule (SM) Localization eve
 
    - Attach a separate `VCF <https://samtools.github.io/hts-specs/VCFv4.2.pdf>`_ file with your FOF-CT dataset to describe the nature and location of the genome modification.
    - In the ``Chrom`` column insert the name of the inserted or deleted DNA fragment.
-   - In the ``Chrom_Start`` and ``Chrom_End`` columns insert the Start and End coordinates of the target chromosome segment with respect to the INSERTION or DELETION.
+   - In the ``Chrom_Start`` and ``Chrom_End`` columns insert the Start and End coordinates of the target chromosome segment with respect to the INSERTION or DELETIONInstructions for reporting the location.

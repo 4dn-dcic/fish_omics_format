@@ -1,6 +1,6 @@
 .. _vol-quality:
 
-SM Localization Quality table
+Localization Quality table
 =============================
 
 Requirement level: optional
@@ -13,12 +13,12 @@ Namespace: *FOF-CT_vol_quality*
 
 Summary
 -------
-This table is *recommended* and is designed to provide **quality metrics** for individual Single Molecule (SM) Localization events. 
+This table is *recommended* and is designed to provide **quality metrics** for individual Localization events. 
 It is **highly recommended** that all depositions contain *X_Loc_Precision*, *Y_Loc_Precision*, *Z_Loc_Precision*, and *Photon_Count* columns. Other columns can be included at the user's discretion. 
 
-However, to align with existing `Light Microscopy Model (LiMi-Model) <https://doi.org/10.1038/s41592-021-01327-9>`_ of metadata specifications, the use of specific column names and descriptions is *conditionally required* in case the described metric is reported. As an example, the column name ``Raw_X`` is conditionally required in case the user intends to report the sub-pixel X coordinate of this SM Localization event, as determined before any performed post-processing correction procedures (i.e. drift correction, chromatic correction, etc.,).
+However, to align with existing `Light Microscopy Model (LiMi-Model) <https://doi.org/10.1038/s41592-021-01327-9>`_ of metadata specifications, the use of specific column names and descriptions is *conditionally required* in case the described metric is reported. As an example, the column name ``Raw_X`` is conditionally required in case the user intends to report the sub-pixel X coordinate of this Localization event, as determined before any performed post-processing correction procedures (i.e. drift correction, chromatic correction, etc.,).
 
-The table is mandatorily indexed by ``Loc_ID`` and each row corresponds to an individual SM Localization event. 
+The table is mandatorily indexed by ``Loc_ID`` and each row corresponds to an individual Localization event. 
 The ``Loc_ID`` column must be immediately followed by ``Channel`` and ``Fluor``.  All other columns, including conditionally required and optional (Optional Column, OC) ones, must follow the three required columns and may be ordered at the user's discretion, as may the rows.
 
 .. warning:: All **MANDATORY** header fields and column names are indicated in **bold**. All *conditionally required* header fields and column names are indicated in *italics*.
@@ -43,7 +43,7 @@ Data Columns
 ------------
 - For full instructions, see :ref:`columns-reference-label`
 
-Each row corresponds to data associated with an individual SM Localization event. Accordingly, the first columns of this table are always ``Loc_ID``, ``Channel``, and ``Fluor``.
+Each row corresponds to data associated with an individual Localization event. Accordingly, the first columns of this table are always ``Loc_ID``, ``Channel``, and ``Fluor``.
 
 The content and order of all other columns are largely at the user's discretion.
 

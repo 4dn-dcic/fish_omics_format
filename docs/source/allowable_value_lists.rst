@@ -20,7 +20,7 @@ The following is a list of fields whose values have to be drawn from allowable v
   * - 2
     - ``Software_Type``
     - The type of this Software used to produce results recorded in this table.
-    - Distance Calculation, DriftCorrection, Precision Assessment, Segmentation, Single Molecule Localization, SpotLoc, SpotLoc+Tracing, Tracing, Other
+    - Distance Calculation, DriftCorrection, Precision Assessment, Segmentation, Sub-pixel Localization, SpotLoc, SpotLoc+Tracing, Tracing, Other
     - Not Applicable
     - Not Applicable
   * - 3

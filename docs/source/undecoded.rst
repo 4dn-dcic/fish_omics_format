@@ -1,6 +1,6 @@
 .. _undecoded:
 
-Undecoded SM Localization Data table
+Undecoded Localization Data table
 ====================================
 
 Requirement level: optional
@@ -13,11 +13,11 @@ Namespace: *FOF-CT_undecoded*
 
 Summary
 -------
-This table is optional and is designed to be used to report the X, Y, Z coordinates of individual SM Localization events before decoding.
+This table is optional and is designed to be used to report the X, Y, Z coordinates of individual Localization events before decoding.
 
-When raw, pre-decoding data are reported, the primary localization data collected across multiplexed hybridization rounds, image frames, and channels are recorded in this table (see example below). The final, decoded SM Localization event is recorded in :ref:`vol-core`."
+When raw, pre-decoding data are reported, the primary localization data collected across multiplexed hybridization rounds, image frames, and channels are recorded in this table (see example below). The final, decoded Localization event is recorded in :ref:`vol-core`."
 
-This table is indexed by ``Loc_ID`` and mandatorily reports, for each primary SM Localization event, its ``X``, ``Y``, ``Z`` coordinates and the ``Image_Frame_ID``, ``Hyb_ID``, ``Channel``, and Fluorophore (``Fluor``) in which it was originally identified.
+This table is indexed by ``Loc_ID`` and mandatorily reports, for each primary Localization event, its ``X``, ``Y``, ``Z`` coordinates and the ``Image_Frame_ID``, ``Hyb_ID``, ``Channel``, and Fluorophore (``Fluor``) in which it was originally identified.
 
 All other columns are at the user's discretion.
 
@@ -41,7 +41,7 @@ Data Columns
 ------------
 - For full instructions see :ref:`columns-reference-label`
 
-This table is indexed by ``Loc_ID`` and therefore each row corresponds to data associated with an individual SM Localization event.
+This table is indexed by ``Loc_ID`` and therefore each row corresponds to data associated with an individual Localization event.
 
 The first columns are always: ``Loc_ID``, ``Hyb_ID``, ``Image_Frame_ID``, ``X``, ``Y``, ``Z``, ``Channel``, ``Fluor``.
 The content and order of all other columns are at the user's discretion. 

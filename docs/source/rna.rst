@@ -25,7 +25,7 @@ the same Gene_ID and the FISH probes are capable of distinguishing them,
 be 6 (or 7) data columns. These are required. All other data columns are
 optional.
 
-In this table, the reported X, Y and Z coordinates are assumed to result from post-processing and quality control procedures performed on primary Single Molecule (SM) Localization events and therefore correspond to what is considered the best-bet location of the RNA molecule under study.
+In this table, the reported X, Y and Z coordinates are assumed to result from post-processing and quality control procedures performed on primary Localization events and therefore correspond to what is considered the best-bet location of the RNA molecule under study.
 
 In the case of multiplexed FISH experiments (i.e.,
 `MERFISH <https://doi.org/10.1073/pnas.1912459116>`_) in which the

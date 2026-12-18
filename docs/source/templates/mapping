@@ -1,4 +1,4 @@
-##FOF-CT_Version=v2.0
+##FOF-CT_Version=v2.1
 ##Table_Namespace=4dn_FOF-CT_mapping
 ##Cell_Type= [use this field in case this table reports boundaries of cells identified as part of this experiment]
 ##Sub_Cell_ROI_Type= [use this field in case this table reports boundaries of subcellular structures identified as part of this experiment]

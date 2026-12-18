@@ -3,6 +3,8 @@
 FOF-bas-CT tables
 ------------------
 
+.. note:: The FOF-bas-CT namespaces intentionally retain the ``4dn_`` prefix (e.g., ``4dn_FOF-CT_core``) for historical reasons, even though the format has since been adopted by the broader community beyond 4DN.
+
 .. list-table::
   :header-rows: 1
 

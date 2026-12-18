@@ -65,7 +65,7 @@ File Header
 Mandatory header lines (all tables)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-**##FOF-CT_Version=** Data format version number. E.g., v2.0
+**##FOF-CT_Version=** Data format version number. E.g., v2.1
 
 **##Table_Namespace=** Identifier for this type of table. Value must be as in the example. E.g., 4dn_FOF-CT_core
 
@@ -87,7 +87,7 @@ sufficient details to ensure interpretation and reproducibility.
 case for localizing individual FISH-omics bright Spots and/or to produce
 three-dimensional (3D) polymeric chromatin Traces.
 
-**#Software_Type:** The type of this Software. Allowed values: Distance Calculation, DriftCorrection, Precision Assessment, Segmentation, Single Molecule Localization, SpotLoc, SpotLoc+Tracing, Tracing, Other
+**#Software_Type:** The type of this Software. Allowed values: Distance Calculation, DriftCorrection, Precision Assessment, Segmentation, Sub-pixel Localization, SpotLoc, SpotLoc+Tracing, Tracing, Other
 
 **#Software_Authors:** The Name(s) of the individual Author(s) of this
 Software. In case there are more than one Authors, individual names
@@ -99,7 +99,7 @@ algorithm that was used, in order to guarantee interpretation and reproducibilit
 
 **#Software_Parameters:** A free-text description of the input parameters used for the specific analysis run performed using this Software.
 This description should provide sufficient details about the analysis parameters that were used, as to
-guarantee interpretation and reproducibility. Example include input paramenter used for assessing the precision of single molecule localization or drift correction in X, Y and Z.
+guarantee interpretation and reproducibility. Example include input paramenter used for assessing the precision of sub-pixel localization or drift correction in X, Y and Z.
 
 **#Software_Repository:** The URL of any repository or archive where the
 Software executable release can be obtained.
