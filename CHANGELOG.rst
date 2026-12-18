@@ -1,10 +1,20 @@
 ==================================================
-4DN FISH Omics Format - Chromatin Tracing (FOF-CT)
+FISH Omics Format - Chromatin Tracing (FOF-CT)
 ==================================================
 
 ---------
 Changelog
 ---------
+
+2.0.1
+-----
+
+* Add entry: terminology change 'SM Localization' -> 'Localization event'
+
+2.0.0
+-----
+
+* Major format and documentation updates.
 
 1.0.0
 -----

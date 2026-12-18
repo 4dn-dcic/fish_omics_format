@@ -75,9 +75,9 @@ The root of the format consists of the **mandatory** :ref:`core` table that defi
 Summary: FISH Omics Format for volumetric Chromatin Tracing
 -----------------------------------------------------------
 
-For FOF-vol-CT the root of the format consists of the **mandatory** :ref:`vol-core` that reports the location of individual SM Localization events, the localization of their target chromosome segments, as well as their associated DNA-FISH bright Spots and chromatin Traces. In addition, two supplementary :ref:`VOL-table-reference-label` support the integration of this :ref:`vol-core` with:
+For FOF-vol-CT the root of the format consists of the **mandatory** :ref:`vol-core` that reports the location of individual Localization events, the localization of their target chromosome segments, as well as their associated DNA-FISH bright Spots and chromatin Traces. In addition, two supplementary :ref:`VOL-table-reference-label` support the integration of this :ref:`vol-core` with:
 
-#. **Supplementary SM Localization properties** such as: 
+#. **Supplementary Localization event properties** such as: 
 
 	* Quality metrics. 
 	* The underlying un-decoded raw localization data.
